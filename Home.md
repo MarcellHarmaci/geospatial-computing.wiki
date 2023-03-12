@@ -1,15 +1,17 @@
-# Features
+# Planning
+
+## Features
 - display user's position, movement speed and direction on a map
 - display GNSS satellites' postion relative to the user
 
-# Tech stack
+## Tech stack
 - Implementation: Kotlin-based native Android application
 - Architecture: MVVM  
 <img src="https://developer.android.com/static/topic/libraries/architecture/images/mad-arch-overview.png" width="500"/><br>
 - `LiveData`: UI state handling
 - `OkHttp`: web traffic if needed
 
-# Map SDK
+## Map SDK
 SDK options I could use to display a map and markers
 
 ### Google Maps SDK for Android
@@ -30,6 +32,6 @@ SDK options I could use to display a map and markers
 - [How to use (Kotlin)](https://github.com/osmdroid/osmdroid/wiki/How-to-use-the-osmdroid-library-(Kotlin))
 - Scarce information
 
-# Questions
+## Questions
 1. Recommended map SDK?
 1. Is there a good way / API to get GNSS data?
