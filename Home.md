@@ -35,3 +35,6 @@ SDK options I could use to display a map and markers
 ## Questions
 1. Recommended map SDK?
 1. Is there a good way / API to get GNSS data?
+
+GSV sentence 
+NMEA
