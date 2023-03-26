@@ -1,10 +1,5 @@
-# Final plan
-
-## UI plan
+# UI plan
 <img src="https://user-images.githubusercontent.com/47602777/227794194-c5038eba-0e8b-4925-bd71-be204d132b8d.png" width=400 />
-
-## Architectural design
-![arch](https://user-images.githubusercontent.com/47602777/227794200-d101b18a-c096-4754-ab58-e3fa09e12aa9.png)
 
 ## Speed view
 In this view I will use a `MapView` on which the current position of the phone will be visible. It will also display the speed and the direction of movement, but I am not sure whether I can show this on the map or put them on an overlaying view.
@@ -12,7 +7,10 @@ In this view I will use a `MapView` on which the current position of the phone w
 ## Satellite view
 I will query NMEA messages from the Android system's `LocationManager`. From these the GSV sentences can be used to determine the position of satellites in view.
 
-### NMEA
+# Architectural design
+![arch](https://user-images.githubusercontent.com/47602777/227794200-d101b18a-c096-4754-ab58-e3fa09e12aa9.png)
+
+## NMEA
 A detailed description of NMEA messages can be found [here](https://receiverhelp.trimble.com/alloy-gnss/en-us/NMEA-0183messages_MessageOverview.html).
 
 ### GSV
@@ -30,7 +28,7 @@ $GBGSV,8,8,25,111,35,221,47,112,4,179,39,114,48,290,48*11
 (Source: [https://receiverhelp.trimble.com/alloy-gnss/en-us/NMEA-0183messages_GSV.html](https://receiverhelp.trimble.com/alloy-gnss/en-us/NMEA-0183messages_GSV.html))
 
 
-#### GSV message fields    
+### GSV message fields    
                                         
 Field | Meaning
 -- | --
@@ -42,5 +40,5 @@ Field | Meaning
 (Source: [https://en.wikipedia.org/wiki/Azimuth](https://en.wikipedia.org/wiki/Azimuth))
 
 
-### petr-s/android-nmea-parser
+## petr-s/android-nmea-parser
 I found a library for parsing NMEA messages: https://github.com/petr-s/android-nmea-parser. I might use or fork this.
