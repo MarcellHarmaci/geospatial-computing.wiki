@@ -45,3 +45,6 @@ I found a library for parsing NMEA messages: https://github.com/petr-s/android-n
 
 ## Research article on determining the position of SVs
 https://community.esri.com/t5/arcgis-maps-sdks-native-blog/positions-of-gps-satellites-in-3d/ba-p/1070293
+
+### Related StackExchange discussion  
+https://gis.stackexchange.com/questions/274941/get-satellite-lon-lat-from-nmea-sentence
