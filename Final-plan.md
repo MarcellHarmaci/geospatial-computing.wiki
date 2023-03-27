@@ -42,3 +42,6 @@ Field | Meaning
 
 ## petr-s/android-nmea-parser
 I found a library for parsing NMEA messages: https://github.com/petr-s/android-nmea-parser. I might use or fork this.
+
+## Research article on determining the position of SVs
+https://community.esri.com/t5/arcgis-maps-sdks-native-blog/positions-of-gps-satellites-in-3d/ba-p/1070293
